@@ -38,7 +38,7 @@ async function askAI() {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
-                model: "де",
+                model: "openai",
                 messages: [
                     { role: "system", content: SYSTEM_PROMPT },
                     { role: "user", content: userText }
